@@ -74,13 +74,14 @@ EasyTransition.transition_to("res://scenes/game.tscn")
 
 ```gdscript
 await EasyTransition.transition_to(
-	"res://scenes/menu.tscn",
-	duration          = 0.8,
-	animation         = EasyTransition.TransitionAnim.WIPE_RADIAL,
-	color             = Color.WHITE,
-	dither            = true,
-	dither_intensity  = 0.7,
-	dither_scale      = 3.0,
+	"res://scenes/menu.tscn",          # path
+	0.8,                               # duration
+	EasyTransition.TransitionAnim.WIPE_RADIAL, # animation
+	Color.WHITE,                       # color
+	null,                              # mask_texture
+	true,                              # dither
+	0.7,                               # dither_intensity
+	3.0,                               # dither_scale
 )
 ```
 
@@ -216,10 +217,12 @@ You can use any black-and-white image: radial gradients, noise, geometric shapes
 var my_mask: Texture2D = preload("res://assets/transitions/star_mask.png")
 
 EasyTransition.transition_to(
-	"res://scenes/level2.tscn",
-	animation    = EasyTransition.TransitionAnim.TEXTURE_LUMINANCE,
-	mask_texture = my_mask,
-	dither       = true,
+	"res://scenes/level2.tscn",                    # path
+	0.5,                                           # duration
+	EasyTransition.TransitionAnim.TEXTURE_LUMINANCE, # animation
+	Color.BLACK,                                   # color
+	my_mask,                                       # mask_texture
+	true,                                          # dither
 )
 ```
 
@@ -307,13 +310,14 @@ EasyTransition.transition_to("res://scenes/game.tscn")
 
 ```gdscript
 EasyTransition.transition_to(
-	"res://scenes/level_2.tscn",
-	duration          = 1.0,
-	animation         = EasyTransition.TransitionAnim.WIPE_LINEAR,
-	color             = Color.WHITE,
-	dither            = true,
-	dither_intensity  = 1.0,
-	dither_scale      = 4.0,
+	"res://scenes/level_2.tscn",               # path
+	1.0,                                       # duration
+	EasyTransition.TransitionAnim.WIPE_LINEAR, # animation
+	Color.WHITE,                               # color
+	null,                                      # mask_texture
+	true,                                      # dither
+	1.0,                                       # dither_intensity
+	4.0,                                       # dither_scale
 )
 ```
 
@@ -323,10 +327,10 @@ EasyTransition.transition_to(
 EasyTransition.set_param("spiral_tightness", 4.0)
 
 await EasyTransition.transition_to(
-	"res://scenes/boss.tscn",
-	duration  = 1.2,
-	animation = EasyTransition.TransitionAnim.SPIRAL,
-	color     = Color(0.1, 0.0, 0.05),
+	"res://scenes/boss.tscn",                 # path
+	1.2,                                      # duration
+	EasyTransition.TransitionAnim.SPIRAL,     # animation
+	Color(0.1, 0.0, 0.05),                   # color
 )
 ```
 
@@ -358,13 +362,14 @@ await EasyTransition.uncover(0.4)
 var mask := preload("res://assets/masks/star.png") as Texture2D
 
 await EasyTransition.transition_to(
-	"res://scenes/menu.tscn",
-	duration     = 0.9,
-	animation    = EasyTransition.TransitionAnim.TEXTURE_LUMINANCE,
-	color        = Color(0.05, 0.05, 0.1),
-	mask_texture = mask,
-	dither       = true,
-	dither_scale = 2.0,
+	"res://scenes/menu.tscn",                      # path
+	0.9,                                           # duration
+	EasyTransition.TransitionAnim.TEXTURE_LUMINANCE, # animation
+	Color(0.05, 0.05, 0.1),                        # color
+	mask,                                          # mask_texture
+	true,                                          # dither
+	0.5,                                           # dither_intensity
+	2.0,                                           # dither_scale
 )
 ```
 
