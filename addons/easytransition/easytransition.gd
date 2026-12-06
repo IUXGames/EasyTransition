@@ -1,5 +1,5 @@
-# easytransition.gd
-extends Node
+	# easytransition.gd
+extends CanvasLayer
 
 # ─── ANIMACIONES ──────────────────────────────────────────────────────────────
 enum TransitionAnim {
