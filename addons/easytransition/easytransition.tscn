@@ -15,7 +15,7 @@ shader_parameter/dither_enabled = false
 shader_parameter/dither_intensity = 0.5
 shader_parameter/dither_scale = 2.0
 
-[node name="EasyTransition" type="Node" unique_id=5893694]
+[node name="EasyTransition" type="CanvasLayer" unique_id=5893694]
 script = ExtResource("1_xt2s6")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=433804822]
